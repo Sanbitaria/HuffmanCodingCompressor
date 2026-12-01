@@ -1,0 +1,15 @@
+# 仓库内统一使用 LF，避免 Windows 与 Unix 之间换行符漂移
+* text=auto eol=lf
+
+# Windows 批处理必须保留 CRLF，否则 cmd 解析异常
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+# 二进制文件不做换行符转换
+*.jar  binary
+*.exe  binary
+*.msi  binary
+*.ico  binary
+*.png  binary
+*.jpg  binary
+*.gif  binary
